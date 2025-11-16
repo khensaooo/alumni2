@@ -1,0 +1,14 @@
+buat database :
+CREATE DATABASE alumni2;
+table :
+CREATE TABLE alumni (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nama VARCHAR(100),
+    nik VARCHAR(20),
+    nisn VARCHAR(20),
+    tempat_lahir VARCHAR(50),
+    tanggal_lahir DATE,
+    alamat TEXT,
+    tahun_lulus YEAR,
+    jurusan VARCHAR(50)
+);
